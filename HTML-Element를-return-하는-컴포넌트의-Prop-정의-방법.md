@@ -13,7 +13,7 @@ export interface TextProps extends HTMLAttributes<HTMLSpanElement> {
 
 ```
 
-다음과 같이 작성을 할경우, onClick 메소드를 부여하지 않아도, 해당 컴포넌트는 onClick 메소드를 전달받아 사용가능하다 
+다음과 같이 작성을 할경우, onClick 메소드를 부여하지 않아도, 해당 컴포넌트는 onClick 메소드를 전달받아 사용가능하다. ( 단, 해당 {...props}를 제네릭으로 전달한 HTMLElement 종류와 일치하는 태그에 전달하는것에 유의한다. )
 ```javascript
 
 <Text onClick={(): void => { console.log('hi!');}} {...props}> // 에러를 일으키지 않는다
