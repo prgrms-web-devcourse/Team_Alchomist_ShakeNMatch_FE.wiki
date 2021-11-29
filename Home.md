@@ -1,7 +1,12 @@
 Welcome to the Team_Alchomist_ShakeNMatch_FE wiki!
 
 ## 📌TWL; Today We Learned
-### react router의 path 대소문자 구분
+### 승록
+
+### 무호
+
+### 사휘
+#### react router의 path 대소문자 구분
 ```react
 <Route path="/user/login" component={LoginPage} />
 ```
@@ -18,3 +23,5 @@ Welcome to the Team_Alchomist_ShakeNMatch_FE wiki!
 
 
 💡 react router의 기존 버전에서는 이 prop의 이름이 ```sensitive``` 였지만, 최근 버전 업그레이드를 통해 ```caseSensitive```로 바뀌었다.
+
+### 상혁
