@@ -1,6 +1,6 @@
 Welcome to the Team_Alchomist_ShakeNMatch_FE wiki!
 
-## Today We Learned..
+## TWL; Today We Learned
 ### react router의 path 대소문자 구분
 ```react
 <Route path="/user/login" component={LoginPage} />
