@@ -16,7 +16,7 @@ interface Type3 extends Type1 {
   d: number;
 }
 
-type Type4<T extends Type1> = T; // Type1 + 알파 인 타입 T만을 받게다는 뜻
+type Type4<T extends Type1> = T; // Type1 + 알파 인 타입 T만을 받게다는 뜻. Type1를 상속받아 T를 확장한다는 뜻이아니다!
 
 const a: Type4<Type2> = {a:'1', b:'2', c:'3', d:'4'}; // Type2는 Type1로부터 상속받지 않은 인터페이스이므로 에러가 나타난다. (a, b, c 키값이 없기때문에 )
 
