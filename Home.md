@@ -2,6 +2,7 @@ Welcome to the Team_Alchomist_ShakeNMatch_FE wiki!
 
 ## 📌TWL; Today We Learned
 ### 승록
++ [Input의 사이즈 속성](./Input의-사이즈-속성)
 
 ### 무호
 + [HTML Element를 return하는 컴포넌트의 Prop정의방법](./HTML-Element를-return-하는-컴포넌트의-Prop-정의-방법)
