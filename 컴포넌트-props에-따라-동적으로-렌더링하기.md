@@ -21,3 +21,7 @@ const Icon = ({ type, color, size, ...props }: IconProps): ReactElement => {
 프롭스로 'type'이라는 값을 받아올 때 그 타입을 스트링 값으로 받아오게 지정해준면, 대괄호 표기법으로 미리 지정해 둔 ICON_TYPES의 프로퍼티에 접근이 가능하게 된다.
 그리고 그 값을 컴포넌트로 활용하기 위해 하나의 변수 값에 할당해준다. 이때 JSX 문법으로 활용하기 위해서 변수 네이밍을 파스칼 케이스 형식으로 생성한다.
 따라서 'type'으로 받아온 변수 값에 따라서 Name의 값을 동적으로 받아올 수 있고, 그 값을 컴포넌트로 리턴하기 때문에 동적으로 렌더링이 가능하였다. 
+
+## 참고 문서
+[자바스크립트 객체란?](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Working_with_Objects)
+[리액트 JSX란?](https://ko.reactjs.org/docs/introducing-jsx.html)
