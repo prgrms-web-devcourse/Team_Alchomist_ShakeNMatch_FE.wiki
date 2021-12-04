@@ -10,4 +10,6 @@
 ## ReactElement vs ReactJSXElement 
 
 
-## CSS 애니메이션 사용하기
+## CSS 가상 선택자
+
+[참고자료](https://aboooks.tistory.com/264)
