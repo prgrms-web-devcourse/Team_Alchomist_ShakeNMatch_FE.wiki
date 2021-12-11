@@ -6,7 +6,7 @@ fast-forward 병합 방식은, 내가 병합하고자하는 브랜치와 병합�
 
 ![](https://backlog.com/git-tutorial/kr/img/post/stepup/capture_stepup1_4_1.png) 
 
-와 같은 상황에서 master에서 분기된 브랜치를 머지하고자 하면, master가 변하지 않았다는 전제 하에, master 브랜치의 끝을 분기된 브랜치와 동일한 곳으로 '끌어오는(빨리감기, fast-forward)'해오는 것만으로도 병합을 처리할 수 있다. 그리고 단순히 포인터를 변경하는 것이기 때문에, commit 이력에는 merge commit이 남지 않는다.
+와 같은 상황에서 master에서 분기된 브랜치를 머지하고자 하면, master가 변하지 않았다는 전제 하에, master 브랜치의 끝을 분기된 브랜치와 동일한 곳으로 '끌어오는(빨리감기, fast-forward)'해오는 것만으로도 병합을 처리할 수 있다. 왜냐하면 병합하고자 하는 브랜치가 병합 타겟 브랜치의 히스토리를 온전히 포함하고 있기 때문이다. 그리고 단순히 포인터를 변경하는 것이기 때문에, commit 이력에는 merge commit이 남지 않는다.
 
 이것이 fast-forward이다. 
 
