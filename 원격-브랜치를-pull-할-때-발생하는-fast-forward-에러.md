@@ -24,9 +24,7 @@ develop 브랜치에서 분기한 feat/SM-74/CocktailReviewModal ('칵테일리�
 
 # 해결방법
 
-git pull origin develop --no-ff를 진행하면 된다.
-
---no-ff 옵션은, no fast forward 를 의미한다. 이렇게 되면 
+git pull origin develop --no-ff/ git pull origin develop --rebase를 진행하면 된다.
 
 
 
