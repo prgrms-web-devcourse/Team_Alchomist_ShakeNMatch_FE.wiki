@@ -3,6 +3,7 @@ Welcome to the Team_Alchomist_ShakeNMatch_FE wiki!
 ## 📌TWL; Today We Learned
 ### 승록
 + [HTML input 태그의 size 속성](./HTML-input-태그의-size-속성)
++ [원격 브랜치를 pull 할 때 발생하는 fast forward 에러](./원격-브랜치를-pull-할-때-발생하는-fast-forward-에러)
 
 ### 무호
 + [HTML Element를 return하는 컴포넌트의 Prop정의방법](./HTML-Element를-return-하는-컴포넌트의-Prop-정의-방법)
