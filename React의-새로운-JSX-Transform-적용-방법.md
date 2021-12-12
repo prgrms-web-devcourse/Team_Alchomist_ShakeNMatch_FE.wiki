@@ -1,4 +1,4 @@
-config 파일에 다음과 같은 presets을 적용시켜준다
+config 파일에 다음과 같은 presets을 적용시켜준다 ( 우리 프로젝트같은경우는 craco.config.js )
 ```javascript
   babel: {
     presets: [
